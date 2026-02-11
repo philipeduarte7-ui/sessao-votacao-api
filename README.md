@@ -326,7 +326,3 @@ Este projeto segue o padrão **Conventional Commits**. Para mais detalhes, consu
 - `fix: corrigir erro de versionamento otimista no JPA`
 - `docs: adicionar exemplos de CURL`
 - `test: adicionar testes de integração para controllers`
-
-## Autor
-
-Desenvolvido seguindo as melhores práticas de desenvolvimento de software.
